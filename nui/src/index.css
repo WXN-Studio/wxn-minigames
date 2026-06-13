@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-transparent overflow-hidden;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', 'Roboto', sans-serif;
+  }
+}
+
+/* Custom glow animations for premium feel */
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(0, 184, 234, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(0, 184, 234, 0.8);
+  }
+}
+
+@keyframes error-pulse {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(220, 38, 38, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(220, 38, 38, 0.8);
+  }
+}
+
+.glow-accent {
+  animation: glow-pulse 2s infinite;
+}
+
+.glow-error {
+  animation: error-pulse 2s infinite;
+}
